@@ -1,0 +1,6 @@
+framework module Pods_syudhahtees {
+  umbrella header "Pods-syudhahtees-umbrella.h"
+
+  export *
+  module * { export * }
+}
